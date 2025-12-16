@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Abangg Paster</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --black: #0c0c0c;
+        --white: #ffffff;
+        --cream: #f4efe6;
+        --soft: #d8d1c4;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background: linear-gradient(140deg, var(--white), var(--cream));
+        color: var(--black);
+        font-family: "Playfair Display", serif;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+      .grain {
+        position: fixed;
+        inset: 0;
+        background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4"/></filter><rect width="160" height="160" filter="url(%23g)" opacity="0.02"/></svg>');
+        pointer-events: none;
+        z-index: 1;
+      }
+      main {
+        position: relative;
+        z-index: 2;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 5rem 2rem 4rem;
+      }
+      header {
+        text-align: center;
+        margin-bottom: 4.5rem;
+      }
+      header h1 {
+        font-size: 3.4rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+      }
+      header h2 {
+        margin-top: 1rem;
+        font-size: 1.9rem;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+      }
+      .divider {
+        width: 140px;
+        height: 1px;
+        background: var(--black);
+        margin: 2.5rem auto 0;
+        opacity: 0.25;
+      }
+      .decor {
+        margin-top: 1.5rem;
+        font-size: 1.8rem;
+        letter-spacing: 0.4rem;
+        opacity: 0.9;
+      }
+      section {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 3.5rem;
+        align-items: center;
+      }
+      .card {
+        background: rgba(255, 255, 255, 0.65);
+        backdrop-filter: blur(8px);
+        border: 1px solid rgba(0, 0, 0, 0.07);
+        padding: 3rem;
+        border-radius: 28px;
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.08);
+      }
+      .card p {
+        line-height: 1.9;
+        font-size: 1.05rem;
+      }
+      .card .light {
+        opacity: 0.85;
+      }
+      .verse {
+        background: linear-gradient(180deg, var(--white), var(--cream));
+        border: 1px solid var(--soft);
+        border-radius: 28px;
+        padding: 2.8rem;
+        font-size: 0.95rem;
+        line-height: 1.9;
+        letter-spacing: 0.3px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.06);
+      }
+      .verse strong {
+        display: block;
+        margin-bottom: 1.2rem;
+        font-weight: 600;
+        font-size: 1.05rem;
+        letter-spacing: 1px;
+        text-align: center;
+      }
+      footer {
+        margin-top: 6rem;
+        text-align: center;
+        font-size: 0.85rem;
+        opacity: 0.7;
+      }
+      @media (max-width: 768px) {
+        section {
+          grid-template-columns: 1fr;
+        }
+        header h1 {
+          font-size: 2.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="grain"></div>
+    <main>
+      <header>
+        <h1>Happy Birthday</h1>
+        <h2>abangg paster</h2>
+        <div class="decor">🎈 🐥 🎈</div>
+        <div class="divider"></div>
+      </header>
+
+      <section>
+        <div class="card">
+          <p>Another year. Still standing. Still becoming.</p>
+          <br />
+          <p>
+            Tetap jadi lelaki yang kuat dan hebat. Yang tenang tapi tahan
+            banting. Yang capek, tapi nggak hilang arah.
+          </p>
+          <br />
+          <p class="light">
+            The world is messy, kadang ngeselin, kadang ya… solokan dunia ini.
+            <br /><br />
+            Tapi somehow, kamu tetap jalan. And that alone is powerful.
+          </p>
+        </div>
+
+        <div class="verse">
+          <strong>Bilangan 6:24–26</strong>
+          TUHAN memberkati engkau dan melindungi engkau;<br />
+          TUHAN menyinari engkau dengan wajah-Nya<br />
+          dan memberi engkau kasih karunia;<br />
+          TUHAN menghadapkan wajah-Nya kepadamu<br />
+          dan memberi engkau damai sejahtera.
+        </div>
+      </section>
+
+      <footer>
+        Made with care and love.<br />
+        <span style="font-size: 0.7rem; opacity: 0.6">JsmnLb</span>
+      </footer>
+    </main>
+  </body>
+</html>
